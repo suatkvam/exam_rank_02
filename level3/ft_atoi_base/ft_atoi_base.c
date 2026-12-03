@@ -27,7 +27,7 @@ int	ft_atoi_base(const char *str, int str_base)
 	while (str[i])
 	{
 		val = get_value(str[i]);
-		if(val < 0 || val > str_base)
+		if(val < 0 || val >= str_base)
 			break;
 		res = res * str_base + val;
 		i++;
